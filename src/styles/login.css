@@ -1,0 +1,245 @@
+/* ========================================= */
+/* FULL SCREEN BACKGROUND */
+/* ========================================= */
+.login-bg {
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* 🔥 Arka planı biraz sakinleştir */
+  position: relative;
+}
+
+.login-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 0;
+}
+
+
+/* ========================================= */
+/* CARD */
+/* ========================================= */
+.login-card {
+  position: relative;
+  z-index: 1;
+
+  width: 300px;
+  padding: 28px 30px 32px;
+  border-radius: 20px;
+
+  /* 🔥 Daha temiz beyaz */
+  background: rgba(255, 255, 255, 0.92);
+
+  backdrop-filter: blur(6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ========================================= */
+/* HEADER */
+/* ========================================= */
+.login-header {
+  display: flex;
+  align-items: center;
+}
+
+.login-logo {
+  height: 80px;
+}
+
+
+/* ========================================= */
+/* COMPANY BADGE (TEK TANIM) */
+/* ========================================= */
+.company-btn {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: default;
+
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+
+/* ========================================= */
+/* TITLE */
+/* ========================================= */
+.login-title {
+  margin: 18px 0 32px;
+  color: #111827;
+  font-size: 26px;
+  font-weight: 600;
+  text-align: left;
+}
+
+
+/* ========================================= */
+/* LABELS */
+/* ========================================= */
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+/* ================= INPUT BASE ================= */
+.login-form input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+
+  background: #f1f3f5;       /* 🔥 NÖTR GRİ */
+  color: #212529;
+
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.login-form input::placeholder {
+  color: #868e96;
+}
+
+/* ================= FOCUS / DOLU ================= */
+.input-focused {
+  background: #e2e0d7 !important;   /* 🔥 DOĞRU KREM */
+  border-color: #adb5bd !important;
+}
+
+
+/* ================= SHOW BUTTON ================= */
+.show-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  height: 28px;
+  padding: 0 12px;
+
+  background: #f1f3f5;      /* input ile AYNI */
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+  color: #212529;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Focus olunca buton da uyumlu */
+.show-btn.input-focused {
+  background: #fff9db;
+  border-color: #adb5bd;
+}
+
+
+/* ========================================= */
+/* ERROR */
+/* ========================================= */
+.error {
+  margin-top: -6px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+
+/* ========================================= */
+/* LOGIN BUTTON */
+/* ========================================= */
+.login-btn {
+  margin-top: 14px;
+  width: 100%;
+  height: 42px;
+  font-size: 14px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+}
+
+
+/* ========================================= */
+/* THEME BUTTON (ŞİMDİLİK PASİF) */
+/* ========================================= */
+.theme-btn {
+  position: absolute;
+  bottom: 22px;
+  right: 22px;
+
+  background: rgba(255, 255, 255, 0.85);
+  padding: 8px 14px;
+  border-radius: 18px;
+  font-size: 13px;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+/* PASSWORD WRAPPER */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 6px;        /* label altındaki boşluk burada */
+}
+
+.password-wrapper input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  padding-right: 92px;
+
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  background: #f1f3f5;
+  color: #212529;
+
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+
+/* INPUT DURUMLARI */
+.input-empty {
+  background: #f3f4f6 !important;
+  border-color: #d1d5db !important;
+}
+
+
