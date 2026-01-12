@@ -1,54 +1,38 @@
-import { useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { getDocuments } from "../api/documentApi";
+
+import FeatureDocumentTable from "../components/FeatureDocumentTable";
+import DashboardTopCards from "../components/DashboardTopCards";
+
+import "./Dashboard.css";
 
 export default function Dashboard() {
-  const navigate = useNavigate();
+  const [rows, setRows] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const token = localStorage.getItem("accessToken");
+    getDocuments().then((data) => {
+      setRows(data);
+      setLoading(false);
+    });
+  }, []);
 
-    if (!token) {
-      navigate("/login");
-    }
-  }, [navigate]);
-
-  const handleLogout = () => {
-    localStorage.removeItem("accessToken");
-    localStorage.removeItem("refreshToken");
-    localStorage.removeItem("expiresAt");
-
-    navigate("/login");
-  };
+  if (loading) {
+    return <div className="dashboard">Yükleniyor…</div>;
+  }
 
   return (
-    <div
-      style={{
-        height: "100vh",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-        gap: "20px",
-        fontFamily: "Arial",
-      }}
-    >
-      <h1>🎉 Giriş Başarılı</h1>
-      <p>Feature-SG Dashboard</p>
+    <div className="dashboard-page">
+      <div className="dashboard-header">
+        <h1>Feature Dashboard</h1>
+        <p>Doküman durum tablosu</p>
+      </div>
 
-      <button
-        onClick={handleLogout}
-        style={{
-          padding: "10px 20px",
-          borderRadius: "8px",
-          border: "none",
-          background: "#dc2626",
-          color: "white",
-          cursor: "pointer",
-          fontSize: "14px",
-        }}
-      >
-        Çıkış Yap
-      </button>
+      {/* ✅ 3 CARD YAN YANA */}
+      <DashboardTopCards rows={rows} />
+
+      {/* TABLO */}
+      <FeatureDocumentTable />
     </div>
   );
 }

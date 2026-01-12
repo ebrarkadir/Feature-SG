@@ -1,0 +1,45 @@
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.chart-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+/* PATH TIMELINE */
+.path-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.path-item {
+  padding-left: 12px;
+  border-left: 4px solid;
+}
+
+.path-date {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.path-value {
+  font-size: 13px;
+  color: #e5e7eb;
+  word-break: break-all;
+}

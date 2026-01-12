@@ -1,0 +1,35 @@
+.dashboard-topgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 24px;
+  margin-bottom: 28px;
+  align-items: stretch;
+}
+
+.topcard {
+  min-width: 0;
+}
+
+.metric-card,
+.pivot-card {
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.metric-scroll,
+.pivot-scroll {
+  flex: 1;
+  overflow: auto;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-topgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card,
+  .pivot-card {
+    height: auto;
+  }
+}

@@ -1,0 +1,209 @@
+/* =====================
+   TABLE CARD
+===================== */
+
+.table-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* =====================
+   TOOLBAR
+===================== */
+
+.table-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+/* SOL TARAF: SEARCH + BUTTONS */
+.table-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* SAĞ TARAF: COUNT */
+.table-toolbar-right {
+  display: flex;
+  align-items: center;
+}
+
+/* =====================
+   SEARCH
+===================== */
+
+.table-search {
+  width: 280px; /* 🔥 SABİT VE DÜZGÜN */
+  height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.table-search::placeholder {
+  color: #64748b;
+}
+
+.table-search:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+/* =====================
+   IMPORT / EXPORT BUTTON
+===================== */
+
+.import-btn,
+.export-btn {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+
+  background: #38bdf8;
+  color: #020617;
+
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.import-btn:hover:not(:disabled),
+.export-btn:hover:not(:disabled) {
+  background: #4cc9f0;
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
+}
+
+.import-btn:disabled,
+.export-btn:disabled {
+  background: #1e293b;
+  border-color: #1e293b;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* =====================
+   FEATURE COUNT
+===================== */
+
+.table-count {
+  font-size: 12px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+/* =====================
+   TABLE
+===================== */
+
+.table-scroll {
+  max-height: calc(100vh - 260px);
+  overflow: auto;
+  border-radius: 8px;
+}
+
+.feature-table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+  background: #0b1220;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.feature-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+
+  background: #020617;
+  color: #38bdf8;
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #1e293b;
+}
+
+.feature-table td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.feature-table tr:hover {
+  background: #020617;
+}
+
+/* =====================
+   HELPERS
+===================== */
+
+.center {
+  text-align: center;
+}
+
+.path {
+  max-width: 300px;
+  word-break: break-all;
+}
+
+.link {
+  color: #38bdf8;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.no-data {
+  text-align: center;
+  padding: 16px;
+  color: #94a3b8;
+}
+
+.info {
+  padding: 24px;
+  color: #38bdf8;
+}
+
+.error {
+  padding: 24px;
+  color: #f87171;
+}
+.table-toolbar-left {
+  position: relative; /* 🔥 KRİTİK */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.preset-btn {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 13px;
+  font-weight: 700;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  background: transparent;
+  color: #e5e7eb;
+
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.preset-btn:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
+}
+

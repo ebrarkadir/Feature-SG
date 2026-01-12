@@ -1,3 +1,20 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #0f172a; /* koyu lacivert */
+  color: #e5e7eb;
+}
+
+h1 {
+  margin-bottom: 16px;
+}
+
+
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;

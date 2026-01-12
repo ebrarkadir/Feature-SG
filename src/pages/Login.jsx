@@ -20,15 +20,13 @@ export default function Login() {
     try {
       const data = await loginRequest(username, password);
 
-      // 🔐 TOKENLARI SAKLA
-      localStorage.setItem("accessToken", data.accessToken);
+      // 🔐 TOKENLARI SAKLA (AXIOS İLE UYUMLU)
+      localStorage.setItem("token", data.accessToken); // 🔴 KRİTİK SATIR
       localStorage.setItem("refreshToken", data.refreshToken);
       localStorage.setItem("expiresAt", data.expiresAt);
 
-      // Şimdilik sadece başarı logu
       console.log("LOGIN OK", data);
 
-      // İleride dashboard vs. gelince değişir
       window.location.href = "/dashboard";
     } catch (err) {
       setError("Kullanıcı adı veya şifre hatalı!");
@@ -42,7 +40,7 @@ export default function Login() {
           <img src={logo} alt="ULAK Logo" className="login-logo" />
         </div>
 
-        <button className="company-btn">ULAK HABERLEŞME A.Ş.</button>
+        <button className="company-btn">Feature-SG Takip</button>
 
         <h2 className="login-title">Kullanıcı Girişi</h2>
 

@@ -1,0 +1,226 @@
+/* ======================================================
+   ROOT DASHBOARD
+   ====================================================== */
+
+.dashboard-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #0f172a;
+  color: #e5e7eb;
+  box-sizing: border-box;
+}
+
+/* ======================================================
+   HEADER
+   ====================================================== */
+
+.dashboard-header {
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #e5e7eb;
+}
+
+.dashboard-header p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* ======================================================
+   TOP GRID (3 CARD YAN YANA)
+   ====================================================== */
+
+.dashboard-topgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 24px;
+  margin-bottom: 32px;
+  align-items: stretch; /* 🔥 CARD YÜKSEKLİKLERİ EŞİT */
+}
+
+/* ======================================================
+   ORTAK CARD STİLİ
+   ====================================================== */
+
+.metric-card,
+.pivot-card {
+  background: #0b1220;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 16px;
+  height: 260px;               /* 🔥 SABİT VE EŞİT */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* ======================================================
+   CARD BAŞLIKLARI
+   ====================================================== */
+
+.metric-title,
+.pivot-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+/* ======================================================
+   CARD İÇİ SCROLL
+   ====================================================== */
+
+.metric-scroll,
+.pivot-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* ======================================================
+   METRIC LIST
+   ====================================================== */
+
+.metric-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed #1e293b;
+}
+
+.metric-row:last-child {
+  border-bottom: none;
+}
+
+/* ======================================================
+   METRIC CELLS
+   ====================================================== */
+
+.rank {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #020617;
+  border: 1px solid #1e293b;
+  text-align: center;
+  line-height: 28px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.name {
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.value {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.value.up {
+  color: #22c55e;
+}
+
+.value.down {
+  color: #ef4444;
+}
+
+.value.same {
+  color: #94a3b8;
+}
+
+.value.neutral {
+  color: #38bdf8;
+}
+
+/* ======================================================
+   METRIC LINK
+   ====================================================== */
+
+.metric-link {
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  color: #e5e7eb;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.metric-link:hover {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* ======================================================
+   PIVOT TABLE
+   ====================================================== */
+
+.pivot-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.pivot-table th {
+  position: sticky;
+  top: 0;
+  background: #020617;
+  color: #38bdf8;
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #1e293b;
+}
+
+.pivot-table td {
+  padding: 8px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.pivot-table tr:hover {
+  background: #020617;
+}
+
+.pivot-table .right {
+  text-align: right;
+  font-weight: 600;
+}
+
+.pivot-table .path {
+  max-width: 260px;
+  word-break: break-all;
+}
+
+.pivot-empty {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* ======================================================
+   RESPONSIVE
+   ====================================================== */
+
+@media (max-width: 1200px) {
+  .dashboard-topgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card,
+  .pivot-card {
+    height: auto;
+  }
+}

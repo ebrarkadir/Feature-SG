@@ -1,0 +1,56 @@
+/* =====================
+   FEATURE DETAIL TABLE
+   ===================== */
+
+.detail-table-card {
+  margin-top: 16px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.detail-table thead {
+  background: #020617;
+}
+
+.detail-table th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #38bdf8;
+  border-bottom: 1px solid #1e293b;
+}
+
+.detail-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.detail-table tbody tr:hover {
+  background: #0b1220;
+}
+
+.detail-table .center {
+  text-align: center;
+}
+
+.detail-table .doc-name {
+  font-weight: 500;
+  color: #e5e7eb;
+}
+
+/* boş veri / loading */
+.detail-info {
+  padding: 16px;
+  color: #94a3b8;
+  font-size: 14px;
+}
